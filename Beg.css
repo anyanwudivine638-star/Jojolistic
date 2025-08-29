@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.Dred{
+    color: aqua;
+    background-color: black;
+    text-align: center;
+}
+.Mac{
+    background-color:blue;
+    /* margin-top: 5px; */
+    padding: 10px;
+    font-weight: bold;
+
+}
